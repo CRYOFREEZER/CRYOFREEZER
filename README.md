@@ -11,7 +11,7 @@ Hiya, my name is Cryo or Vice!! I am 18 years old, 10th of July! I use any prono
 
 <details>
 <summary> ⚉ BYI! </summary>
-I am uncomfortable with showing my face and voice to anyone online so i will not be participating in calls<br/>I have a hard time understanding jokes most of the time so It would be nice if you could use tonetags<br/>I can be pretty defensive when it comes to people slandering my favourite characters<br/>I try my best to be as positive as I can but sometimes it can get too much for me to handle!!<br/>I have a REALLY bad memory so there's a HIGH CHANCE that I will forget people's existence :( 
+I am uncomfortable with showing my face and voice to anyone online so i will not be participating in calls<br/>I have a hard time understanding jokes most of the time so It would be nice if you could use tonetags<br/>I can be pretty defensive when it comes to people slandering my favourite characters<br/>I try my best to be as positive as I can but sometimes it can get too much for me to handle!!<br/>I have a REALLY bad memory so there's a HIGH CHANCE that I will forget people's existence :(<br/>
 SOCIALLY AWKWARD WARRIOR!! I have a VERY hard time holding conversations unless i'm close with you!!<br/>I find it difficult to connect to people if they are already in a big friend group (I feel out of place)<br/>I get attached to people easily and will talk NONSTOP about topics/media that I enjoy!!<br/>I LOVE CONNECTING WITH PEOPLE WHO HAVE THE SAME INTERESTS LIKE YES PLEASE INT WITH ME!! ^_^ 
 </details>
 
