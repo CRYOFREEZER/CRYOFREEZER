@@ -18,7 +18,7 @@ SOCIALLY AWKWARD WARRIOR!! I have a VERY hard time holding conversations unless 
 <img align="left" width="10%" src="https://files.catbox.moe/norv9u.webp">
 <details>
 <summary> ⚉ INTERESTS!  </summary>
-</ins>Media!!<ins>: Scott Pilgrim‎, Madoka Magica, Alien Stage‎, ‎Sanrio, Beastars, Chiikawa, Warrior Cats‎, Gravity falls, Teenage Mutant Ninja Turtles and ‎Neon Genesis Evangelion.<br/><br/> </ins>Video Games!!<ins>:Any 2000s Games!, Klonoa, Slime Rancher, Pokémon, Toro inoue and Friends, Purrfect Apawcalypse, Deltarune, ‎Sonic The Hedgehog, The Legend Of Zelda, Digimon, Animal Crossing, Kirby, LittleBigPlanet, Plants Vs Zombies, ‎Persona, Your Turn To Die, Final Fantasy, ‎Resident Evil, Animal Jam, ‎Club Penguin, Moshi Monsters and Super Smash Bros.<br/><br/> </ins>‎ Music!!<ins>:Rob Zombie, Halestorm, Electric Light Orchestra, Guns N' Roses, Metallica, ‎Iron Maiden‎, Cascada, Nine Inch Nails‎, Linkin Park, Miss Construction, Rihanna‎, ‎Kesha.‎ ‎‎
+Media!: Scott Pilgrim‎, Madoka Magica, Alien Stage‎, ‎Sanrio, Beastars, Chiikawa, Warrior Cats‎, Gravity falls, Teenage Mutant Ninja Turtles, ‎Neon Genesis Evangelion and Haunted Hotel.<br/><br/> Video Games!: Any 2000s Games!, Klonoa, Slime Rancher, Pokémon, Toro inoue and Friends, Purrfect Apawcalypse, Cookie Run Kingdom, Deltarune, ‎Sonic The Hedgehog, The Legend Of Zelda, Digimon, Animal Crossing, Kirby, LittleBigPlanet, Plants Vs Zombies, ‎Persona, Your Turn To Die, Final Fantasy, ‎Resident Evil, Animal Jam, ‎Club Penguin, Moshi Monsters and Super Smash Bros.<br/><br/> ‎ Music!:Rob Zombie, Halestorm, Electric Light Orchestra, Guns N' Roses, Metallica, ‎Iron Maiden‎, Nine Inch Nails‎, Linkin Park, Miss Construction, Rihanna‎ and Kesha.‎ ‎‎
   
 </details>
 
