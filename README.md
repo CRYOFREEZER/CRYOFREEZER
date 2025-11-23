@@ -25,7 +25,7 @@ Media!: Scott Pilgrim‎, Madoka Magica, Alien Stage‎, ‎Sanrio, Beastars, Ch
 <img align="right" width="40%" src="https://files.catbox.moe/pb5pma.webp">
 <details>
 <summary> ⚉ DNI!  </summary>
-Basic DNI<br/>Proshippers<br/>Anyone Under 17!!!<br/>‎Anyone Over 22!!!<br/>TCC (True Crime Community)<br/>FNAF FANDOM AND FANS (Very Bad Experiences)<br/>HH/HB fans (Hazbin Hotel/Helluva Boss)<br/>People who complain about Ships all the time<br/>People who copy skins<br/>Roblox Fandoms<br/>‎Alfreds Playhouse Fans<br/>‎Sexualizers<br/>‎‎Anyone who cross boundaries<br/>HEAVY venters<br/>Genshin impact Fans<br/>Harry Potter Fans
+Basic DNI<br/>Proshippers<br/>Anyone Under 17!!!<br/>‎Anyone Over 22!!!<br/>TCC (True Crime Community)<br/>FNAF FANDOM AND FANS (Very Bad Experiences)<br/>People who complain about Ships all the time<br/>People who copy skins<br/>Roblox Fandoms<br/>‎Alfreds Playhouse Fans<br/>‎Sexualizers<br/>‎‎Anyone who cross boundaries<br/>HEAVY venters<br/>Genshin impact Fans<br/>Harry Potter Fans
 </details>
 
 # THANK YOU FOR READING ^_^
